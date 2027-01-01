@@ -1,13 +1,20 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.buymacbook/price-lookup",
-  "title": "BuyMacbook.co Live MacBook & Local AI Mac Finder",
-  "description": "Free keyless remote MCP server: 29 open-weight local-AI models mapped to Apple Silicon RAM and primary-source measured tok/s, plus live MacBook, Mac Studio, and refurbished street prices across 20 countries.",
-  "version": "1.6.0",
-  "homepage": "https://buymacbook.co/run-ai-locally",
+  "description": "Live MacBook & Mac Studio prices in 20 countries: 11 tools (29 local-AI models, deals, trade-in).",
+  "title": "BuyMacbook.co Live MacBook & Local-AI Price Lookup",
+  "version": "1.6.1",
+  "websiteUrl": "https://buymacbook.co/data",
   "repository": {
     "url": "https://github.com/founden-bot/buymacbook-plugin",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://buymacbook.co/brand/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
