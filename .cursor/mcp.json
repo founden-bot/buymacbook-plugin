@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "buymacbook": {
+      "url": "https://buymacbook.co/api/mcp/cursor"
+    }
+  }
+}
